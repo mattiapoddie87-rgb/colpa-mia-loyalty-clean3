@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Colpa Mia Loyalty</title>
+</head>
+<body>
+  <h1>Colpa Mia Loyalty</h1>
+  <p>Sito deployato con Netlify + Stripe.</p>
+  <form action="/.netlify/functions/create-checkout-session" method="POST">
+    <label>Importo (€):</label>
+    <input type="number" name="amount" value="5" min="1">
+    <button type="submit">Paga ora (test)</button>
+  </form>
+</body>
+</html>
